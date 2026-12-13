@@ -141,6 +141,8 @@ DomainName,chitchat.gg,,Block,Low,Chat Website,Chat Website,,,,,FALSE
 DomainName,touchchatapp.com,,Block,Low,Chat Website,Chat Website,,,,,FALSE
 DomainName,cwtch.im,,Block,Low,Chat Website,Chat Website,,,,,FALSE
 DomainName,wire.com,,Block,Low,Chat Website,Chat Website,,,,,FALSE
+DomainName,joyclub.com,,Block,Low,Chat Website,Chat Website,,,,,FALSE
+DomainName,fetlife.com,,Block,Low,Chat Website,Chat Website,,,,,FALSE
 Url,https://apps.microsoft.com/detail/9nmtvmrj7n1k,,Block,Low,Chat App - Revolt,Chat App - Revolt,,,,,FALSE
 Url,https://github.com/UnigramDev/Unigram,,Block,Low,Chat App - Unigram,Chat App - Unigram,,,,,FALSE
 Url,https://github.com/mattermost/mattermost,,Block,Low,Chat App - MatterMost,Chat App - MatterMost,,,,,FALSE
